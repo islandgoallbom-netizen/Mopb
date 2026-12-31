@@ -1,0 +1,32 @@
+name: ROCKET CARS Config Only
+
+on:
+  push:
+    paths:
+      - "ps4/CUSA00034_V01.00/config.json"
+      - ".github/workflows/**"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check-config:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v5
+
+      - name: Validate config.json
+        run: |
+          python3 - <<'EOF'
+          import json
+          from pathlib import Path
+
+          cfg = json.loads(Path("ps4/CUSA00034_V01.00/config.json").read_text(encoding="utf-8"))
+          assert cfg["game"]["title_id"] == "CUSA00034"
+          assert cfg["play_menu"]["offline_option"]["label"] == "PLAY OFFLINE"
+          assert cfg["split_screen_join"]["trigger_button"] == "Options"
+          print("config.json is valid.")
+          EOF
