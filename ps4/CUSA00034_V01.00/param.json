@@ -1,0 +1,14 @@
+{
+  "title": "ROCKET CARS",
+  "title_id": "CUSA00034",
+  "version": "01.00",
+  "platform": "PS4",
+  "files": [
+    "config.json",
+    "param.json",
+    "icon0.png",
+    "pic0.png",
+    "Intro.mp4",
+    "Screenshot_20261231-173502_3.png"
+  ]
+}
