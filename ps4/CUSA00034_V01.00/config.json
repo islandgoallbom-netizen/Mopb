@@ -1,0 +1,141 @@
+{
+  "game": {
+    "title": "ROCKET CARS",
+    "title_id": "CUSA00034",
+    "version": "01.00",
+    "platform": "PS4",
+    "directory": "ps4/CUSA00034_V01.00/",
+    "config_path": "ps4/CUSA00034_V01.00/config.json",
+    "assets": {
+      "icon0": "ps4/CUSA00034_V01.00/icon0.png",
+      "pic0": "ps4/CUSA00034_V01.00/pic0.png",
+      "intro": "ps4/CUSA00034_V01.00/Intro.mp4",
+      "intro_style": "clean_no_text",
+      "exhibition_reference_screen": "ps4/CUSA00034_V01.00/Screenshot_20261231-173502_3.png",
+      "param_metadata": "ps4/CUSA00034_V01.00/param.json"
+    },
+    "files_manifest": [
+      "ps4/CUSA00034_V01.00/icon0.png",
+      "ps4/CUSA00034_V01.00/pic0.png",
+      "ps4/CUSA00034_V01.00/Intro.mp4",
+      "ps4/CUSA00034_V01.00/config.json"
+    ],
+    "pkg_note": "Configuration and reference file only. Does not compile or generate a PS4 PKG file."
+  },
+  "play_menu": {
+    "main_button": "PLAY",
+    "offline_option": {
+      "label": "PLAY OFFLINE",
+      "instant_start": true,
+      "default_mode": "vs_bots"
+    }
+  },
+  "controls": {
+    "controller": "DualShock 4",
+    "gameplay": {
+      "move_steering": "Left Stick (locked - do not change)",
+      "camera_look": "Right Stick (locked - do not change)",
+      "accelerate": "R2",
+      "reverse_brake": "L2",
+      "jump": "Square",
+      "boost": "Cross (X)",
+      "powerslide": "Circle",
+      "ball_cam": "Triangle",
+      "air_roll_left": "L1",
+      "air_roll_right": "R1",
+      "air_roll_free": null
+    },
+    "menus": {
+      "pause": "Options",
+      "settings_tab_left": "L1",
+      "settings_tab_right": "R1"
+    }
+  },
+  "pause_menu": {
+    "training_mode": [
+      "Exit Training",
+      "Settings"
+    ],
+    "match_mode": [
+      "Exit Match",
+      "Settings"
+    ]
+  },
+  "exhibition_match": {
+    "reference_ui": "EXHIBITION MATCH",
+    "modes": [
+      "vs_bot",
+      "vs_bots",
+      "custom_stadium"
+    ],
+    "arena": {
+      "custom_stadium_enabled": true,
+      "name": "Custom ROCKET CARS Arena",
+      "fallback_label": "Exhibition Arena"
+    },
+    "bots": {
+      "enabled": true,
+      "supports_single_bot": true,
+      "supports_multiple_bots": true,
+      "difficulty_options": [
+        "Rookie",
+        "Pro",
+        "All-Star",
+        "Unfair"
+      ],
+      "default_difficulty": "All-Star",
+      "ai_bots_roster": [
+        "Gemini",
+        "ChatGPT",
+        "Grok",
+        "Claude"
+      ]
+    },
+    "mutators_and_cheats": {
+      "cheat_menu_enabled": true,
+      "unlimited_boost": false,
+      "ball_size": "normal",
+      "ball_size_options": [
+        "normal",
+        "large",
+        "giant"
+      ]
+    }
+  },
+  "split_screen_join": {
+    "trigger_button": "Options",
+    "player_2_can_join_mid_session": true,
+    "layout": "horizontal_or_vertical",
+    "auto_rebalance_bots": true,
+    "bots_roster": [
+      "Gemini",
+      "ChatGPT",
+      "Grok",
+      "Claude"
+    ]
+  },
+  "multiplayer": {
+    "local_2p_split_screen": {
+      "enabled_by_default": false,
+      "player_1": "Same as controls.gameplay",
+      "player_2": "Same as controls.gameplay (customizable in Settings)"
+    }
+  },
+  "codes": [
+    {
+      "code": "1sgiu",
+      "reward": "Real Madrid goal celebration",
+      "category": "goal_explosion_celebration"
+    },
+    {
+      "code": "2wixcobe",
+      "reward": "Popcorn boost",
+      "category": "boost"
+    },
+    {
+      "code": "3 ghh",
+      "reward": "Fennec car",
+      "category": "vehicle"
+    }
+  ]
+}
